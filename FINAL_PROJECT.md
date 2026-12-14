@@ -1,0 +1,180 @@
+# Evil-Eye Clutch: final project write-up
+
+Interactive Device Design, Fall 2026. Team: Dhanushikka Ravichandiran (design, CAD, assembly) and Amar (firmware, electronics).
+
+This page answers each item in the class's `FinalProject.md`, deliverable by deliverable and then rubric row by rubric row. Build instructions are in the [README](README.md).
+
+> **Still to add before submitting** (the repository does not hold these, so they are marked `TO ADD` below):
+> 1. The concept we handed in on November 9: timeline, parts list, fall-back plan.
+> 2. Hand sketches and notes made without AI.
+> 3. The test plan, and what we saw and heard from people who tried it.
+> 4. Reflections, in our own words.
+> 5. The group work distribution questionnaire (a class form, not part of this repository).
+
+---
+
+## Deliverables
+
+### 1. Concept
+
+**Big idea.** A talisman that listens. The evil eye is a charm people already wear for protection. Ours opens when you press it: a perforated dome flips away from the blue eye, the eye records what you say and takes one photo through its pupil, and it closes again when you press a second time. The entries become a private journal on your laptop. Opening and closing the eye is the whole interface: open means it is listening, closed means it is not.
+
+**Parts.** Listed in the [README hardware table](README.md#hardware).
+
+**Timeline, as it happened** (dates from the git history and the journal's own log):
+
+| Date | What |
+|---|---|
+| Nov 9 | Concept submitted in class. |
+| Nov 27 | First commit: CAD for P0 (flat shutter jig) and P1 (curved-visor brooch). |
+| Nov 29 | Firmware for button, servo, recording and the web control page. |
+| Nov 30 | Clutch shell and lid generated (P2). |
+| Dec 2 | Decided to move the board into the eye so the camera becomes the pupil. |
+| Dec 3 | First two entries synced from the bench: voice plus photo, end to end. |
+| Dec 7 | Breadboard replaced by soldered joints, shell printed, final presentation. 106 entries recorded by people in class. |
+| Dec 14 | Write-up. |
+
+`TO ADD: the original Nov 9 concept sheet, including the planned timeline and the fall-back plan.`
+
+### 2. Functioning project
+
+The core loop closes on the real hardware: button press → dome opens → recording starts → photo taken → second press → saved → dome closes → laptop syncs, transcribes and adds the entry to the journal. See [How it works](README.md#how-it-works).
+
+| Closed | Open |
+|---|---|
+| ![The built clutch with the dome covering the eye](media/clutch_eye_closed.jpg) | ![The built clutch with the blue eye showing and the camera in its pupil](media/clutch_eye_open.jpg) |
+
+### 3. Documentation of design process
+
+Three prototypes, each kept in the repository with its files and notes:
+
+| Stage | Folder | What it taught us |
+|---|---|---|
+| P0: flat rotating shutter | [evil-eye-brooch-P0](evil-eye-brooch-P0) | The sweep works, but the jig is far too big to wear. |
+| P1: curved-visor brooch, 100 × 66 × 46 mm | [curved-visor-P1](curved-visor-P1), with its [design review](curved-visor-P1/DESIGN_REVIEW.md) | The mechanism and the electronics do not both fit in something small enough to pin on. |
+| P2: clutch, 200 × 132 × 52 mm | [clutch-P2](clutch-P2) | Doubling the outline leaves room for a rigid dome, a standard servo and a power bank. |
+
+Design pictures, in the order they were made, are in [clutch-P2/pictures](clutch-P2/pictures): parts and module (1 to 3), layout options (4 to 6), button mount (7), surface ideas (8 to 10), power wiring (11), servo arm (12), the camera-in-the-eye studies (13 to 18) and the final circuit (19). Earlier wiring and placement drawings are in [docs](docs). The early notes are in [PROJECT_HANDOFF.md](PROJECT_HANDOFF.md).
+
+### 4. Archive of code and design files
+
+Everything needed to rebuild it is in this repository.
+
+| What | Where |
+|---|---|
+| Firmware | [circuit-mvp/brooch_web/brooch_web.ino](circuit-mvp/brooch_web/brooch_web.ino) |
+| Step-by-step hardware tests | [circuit-mvp/tests](circuit-mvp/tests), [firmware](firmware) |
+| Journal sync and transcription | [circuit-mvp/journal_sync.py](circuit-mvp/journal_sync.py) |
+| CAD source (CadQuery) | [clutch-P2/build.py](clutch-P2/build.py), [clutch-P2/eye_cam.py](clutch-P2/eye_cam.py) |
+| Print files | [clutch-P2/stl](clutch-P2/stl), [clutch-P2/step](clutch-P2/step) |
+| Wiring | [README wiring table](README.md#wiring) and [the circuit drawing](clutch-P2/pictures/19_circuit_camera_eye.png) |
+| Assembly order | [README: putting the eye together](README.md#putting-the-eye-together) |
+
+### 5. Video of testing with people
+
+| Video | What it shows |
+|---|---|
+| [Open and close](media/1_open_and_close.mp4) (6 s, Dec 6) | The clutch held up at the Makerlab: a press opens the eye, a second press closes it. |
+| [Eye close-up](media/2_eye_close_up.mp4) (6 s) | The dome flipping away from the blue eye and back, in the hand. |
+| [Presentation and journal](media/3_presentation_and_journal.mp4) (16 s, Dec 7) | The table at the final presentation, then the laptop with the journal page filling up with entries and their photos. |
+
+### 6. Reflections on process
+
+`TO ADD, in our own words. Facts from the build that may be worth reflecting on:`
+
+- The size target changed twice. The brooch could not hold a servo, a board and a battery, and the project only worked once it became a clutch.
+- The shell was designed around a mini breadboard. The breadboard we actually had was bigger, so on the last day every joint was soldered instead, testing the motor after each one.
+- The shell and lid were printed from catalogue dimensions, not from measurements of the real button and power bank.
+- The camera sits upside down in the eye. We only noticed in the journal, and fixed it on the laptop side.
+- The clutch has no clock, so entries carry the time they were synced, not the time they were spoken.
+
+### 7. Group work distribution questionnaire
+
+`TO ADD: filled in on the class form.` Who did what: Dhanushikka did the concept, CAD, printing and assembly. Amar did the firmware, the electronics and the soldering.
+
+---
+
+## Rubric
+
+### Planning (10%)
+
+See the timeline under [Concept](#1-concept). The functional check-off loop (voice and photo from button press to journal page) was working on the bench by December 3, four days before the presentation. `TO ADD: the Nov 9 plan.`
+
+### Project selection: topic, motivation, user experience (10%)
+
+**Topic.** A wearable voice journal in the shape of an evil eye.
+
+**Motivation.** Journaling apps ask you to take out a phone, unlock it and type. We wanted something you can speak to in a few seconds, that looks like jewellery and not like a gadget, and that makes it obvious to everyone nearby when it is recording. A covered eye cannot see or hear; an open one can.
+
+**User experience.**
+
+1. The clutch is closed. The dome covers the eye.
+2. You press the button on the top edge. It lights up and the dome flips behind the eye in about a third of a second.
+3. You speak. The eye takes one photo of what is in front of it.
+4. You press again. The light goes out and the dome closes.
+5. Later, at your laptop, the entry appears in your journal as text with its photo. The audio is not kept, and nothing leaves the laptop.
+
+### Exploration of ideas: sketches and notes, no AI (10%)
+
+`TO ADD: hand sketches and notes.` The repository has only computer-made pictures. The one concept image in [concepts](concepts) was AI-generated and does not count for this row.
+
+### Documentation of idea development (10%)
+
+See [Documentation of design process](#3-documentation-of-design-process). The camera-eye decision is the clearest example of depth: [option mock](clutch-P2/pictures/13_camera_option_A_mock.png), [fit study](clutch-P2/pictures/14_camera_in_eye_study.png), [both eyes compared](clutch-P2/pictures/15_both_eyes.png), [assembly steps](clutch-P2/pictures/16_camera_eye_steps.png), [wire exit](clutch-P2/pictures/17_wire_exit.png), [stack](clutch-P2/pictures/18_camera_eye_stack.png).
+
+### Functional interaction with human participants (10%)
+
+The system is autonomous, not wizarded. At the final presentation on December 7, people in class pressed the button themselves. The journal logged **106 entries between 18:02 and 19:14**, 97 of them with a photo. The entries and photos are personal and show classmates, so they are kept out of this public repository.
+
+Video: see [deliverable 5](#5-video-of-testing-with-people).
+
+### Evidence of technical development (10%)
+
+See [Archive of code and design files](#4-archive-of-code-and-design-files). All of it is in this repository: https://github.com/rdhanushikka/evil-eye-clutch
+
+### Evidence of iteration (10%)
+
+- **Form:** shutter jig → brooch → clutch (P0, P1, P2 above).
+- **Eye:** a solid printed eye became a hollow two-part eye holding the board, so the camera lens is the pupil. This needed a new separate axle with a groove for six wires.
+- **Wiring:** breadboard → soldered joints with heat-shrink, tested after each joint.
+- **Firmware:** [button and servo only](circuit-mvp/brooch_mvp) → [Qwiic button](circuit-mvp/brooch_mvp_qwiic) → [web control page, recording, camera](circuit-mvp/brooch_web). File downloads and deletes are refused while a recording is in progress, so a sync cannot disturb an entry being made.
+- **Journal:** two separate scripts (fetch, then transcribe) became one sync script that also runs by itself in the background.
+- **After the presentation:** photos came out upside down, so the sync script now turns each one 180°.
+
+### Test with users (20%)
+
+**How.** At the final presentation on December 7, classmates used the clutch for about an hour. Every press was logged by the journal, so the numbers below come from the device itself.
+
+`TO ADD: the test plan. What we told people, what we wanted to find out, and how many people tried it.`
+
+**What the log shows.**
+
+| | |
+|---|---|
+| Entries | 106 |
+| Entries with a photo | 97 |
+| Median length | 1.9 seconds |
+| Entries under 3 seconds | 69 |
+| Transcribed as "(no speech heard)" | 34 |
+| Transcribed as the single word "you" | 18 |
+| Entries of five words or more | 34 |
+| Longest entry | 18 seconds, 75 words |
+
+**What that tells us.**
+
+- The mechanism held up: more than a hundred open and close cycles in an hour, with a photo on nine out of ten.
+- About two thirds of the entries are too short to hold a sentence, and a third have no speech at all. The log cannot say why. `TO ADD: what we saw. Were people pressing twice just to watch the dome move?`
+- On silence, the transcription model invents the word "you". Those 18 entries are an artefact of the model, not something anyone said.
+- When people did speak for more than a few seconds, the text came out as sentences.
+
+**What we would change next** (not built yet):
+
+- Do not save an entry shorter than about two seconds, or at least leave it out of the journal.
+- Drop entries where the model hears no speech, and filter the lone "you".
+
+`TO ADD: what people said and did, and any quotes.` Video: see [deliverable 5](#5-video-of-testing-with-people).
+
+### Communication and documentation of final design (10%)
+
+- Text and drawings sufficient to rebuild it: [README](README.md).
+- Photos and video of the finished clutch: [deliverable 2](#2-functioning-project) and [deliverable 5](#5-video-of-testing-with-people).
