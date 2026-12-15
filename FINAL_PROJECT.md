@@ -1,6 +1,6 @@
 # Evil-Eye Clutch: final project write-up
 
-Interactive Device Design, Fall 2026. Team: Dhanushikka Ravichandiran (design, CAD, assembly) and Ammar Syed (firmware, electronics).
+Interactive Device Design, Fall 2026. Team: Dhanushikka Ravichandiran and Ammar Syed. We worked on everything together: concept, CAD, 3D printing, assembly, firmware, electronics and soldering.
 
 This page answers each item in the class's `FinalProject.md`, deliverable by deliverable and then rubric row by rubric row. Build instructions are in the [README](README.md).
 
@@ -112,9 +112,7 @@ Watching people use it was the best part. People really liked it, and a lot of t
 
 ### 7. Group work distribution questionnaire
 
-Also submitted on the class form. If we had $1000 to split between us, we'd split it 50/50. We both put in roughly equal effort and worked closely together the whole way, so it's only fair.
-
-Who did what: Dhanushikka did the concept, CAD, printing and assembly. Ammar did the firmware, the electronics and the soldering.
+We split the work 50/50. We both worked on the concept, CAD, 3D printing, assembly, firmware, electronics and soldering, side by side the whole way.
 
 ---
 

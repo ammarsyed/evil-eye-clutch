@@ -2,7 +2,7 @@
 
 A clutch shaped like an evil eye. Press the button on its edge and a perforated dome flips away from the blue eye, the eye starts listening and takes one photo through its pupil. Press again and it stops, saves, and the dome closes. Later, a laptop pulls the entries off over Wi-Fi, turns the speech into text on the laptop itself, and adds them to a journal page.
 
-Built for an Interactive Devices class by Dhanushikka Ravichandiran (design, CAD, assembly) and Ammar Syed (firmware, electronics).
+Built for an Interactive Devices class by Dhanushikka Ravichandiran and Ammar Syed, who worked on everything together: concept, CAD, 3D printing, assembly, firmware, electronics and soldering.
 
 ![The eye module closed and open, the clutch exploded, and the finished clutch from the front](clutch-P2/pictures/3_clutch.png)
 
