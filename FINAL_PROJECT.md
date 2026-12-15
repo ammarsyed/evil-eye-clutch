@@ -10,7 +10,6 @@ This page answers each item in the class's `FinalProject.md`, deliverable by del
 > 3. The test plan, and what we saw and heard from people who tried it.
 > 4. Reflections, in our own words.
 > 5. The group work distribution questionnaire (a class form, not part of this repository).
-> 6. The storyboard of the interaction, saved as `media/storyboard.jpg`.
 
 ---
 
@@ -118,8 +117,6 @@ See the timeline under [Concept](#1-concept). The functional check-off loop (voi
 **Storyboard.**
 
 ![Storyboard of the clutch interaction: closed, press, open and listening, press again, journal entry on the laptop](media/storyboard.jpg)
-
-`TO ADD: media/storyboard.jpg`
 
 ### Exploration of ideas: sketches and notes, no AI (10%)
 
