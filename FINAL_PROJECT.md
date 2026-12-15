@@ -54,6 +54,16 @@ Three prototypes, each kept in the repository with its files and notes:
 | P1: curved-visor brooch, 100 × 66 × 46 mm | [curved-visor-P1](curved-visor-P1), with its [design review](curved-visor-P1/DESIGN_REVIEW.md) | The mechanism and the electronics do not both fit in something small enough to pin on. |
 | P2: clutch, 200 × 132 × 52 mm | [clutch-P2](clutch-P2) | Doubling the outline leaves room for a rigid dome, a standard servo and a power bank. |
 
+**Verplank diagram.** From the idea down to the one control a person touches.
+
+![Verplank diagram of the Evil-Eye Clutch: idea, metaphor, model, display, error, scenario, task, control](media/verplank.png)
+
+**System architecture.** What talks to what, and over which wire.
+
+![System architecture: Qwiic button over I2C and servo over PWM to the XIAO ESP32S3 Sense in the eye, powered by a power bank, syncing to the laptop over Wi-Fi](media/architecture.png)
+
+The storyboard of the interaction is under [User experience](#project-selection-topic-motivation-user-experience-10). What we changed after testing is under [Evidence of iteration](#evidence-of-iteration-10) and [Test with users](#test-with-users-20).
+
 Design pictures, in the order they were made, are in [clutch-P2/pictures](clutch-P2/pictures): parts and module (1 to 3), layout options (4 to 6), button mount (7), surface ideas (8 to 10), power wiring (11), servo arm (12), the camera-in-the-eye studies (13 to 18) and the final circuit (19). Earlier wiring and placement drawings are in [docs](docs). The early notes are in [PROJECT_HANDOFF.md](PROJECT_HANDOFF.md).
 
 ### 4. Archive of code and design files
