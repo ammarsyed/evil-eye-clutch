@@ -8,7 +8,7 @@ This page answers each item in the class's `FinalProject.md`, deliverable by del
 > 1. The concept we handed in on November 9: timeline, parts list, fall-back plan.
 > 2. Hand sketches and notes made without AI.
 > 3. The test plan, and what we saw and heard from people who tried it.
-> 4. Reflections, in our own words.
+> 4. Dhanu's reflection, in her own words.
 > 5. The group work distribution questionnaire (a class form, not part of this repository).
 
 ---
@@ -90,7 +90,19 @@ Everything needed to rebuild it is in this repository.
 
 ### 6. Reflections on process
 
-`TO ADD, in our own words. Facts from the build that may be worth reflecting on:`
+#### Ammar's reflection
+
+I learned a lot on this project, a lot of it hands-on stuff I had never done before. We learned how different plastics behave on the 3D printers, how 3D files go from a design to an actual print, laser cutting and engraving, and how to strip wire and solder. Basically all the handyman skills that go into building a real device, plus a lot of debugging.
+
+On the technical side, we wrote the firmware that makes the clutch work: the button, the servo, the recording and the camera. We had to understand which wire goes where, and how to debug when a connection was off or something just stopped working. We also learned what it looks like to iterate when the design doesn't work the way you thought it would once the wires and hardware actually go in. The breadboard we planned around didn't fit in the shell, so on the last day we got rid of it and soldered every joint together instead, testing the motor after each one. It took up less room and nothing could come loose, so it held up on demo day.
+
+The plan changed a lot too. We started with a brooch, then a bigger brooch, then a clutch, once we realized the servo, the board, the battery and all the wiring just weren't going to fit in something you pin on. The mechanism that moves the eye and the dome also kept getting bigger as we found mistakes in the design. Late in the build we moved the board into the eye itself, so the camera became the pupil.
+
+Watching people use it was the best part. People really liked it, and a lot of them pressed the button twice just to watch the eye open and close. Honestly that was probably the coolest thing about it, and some people didn't care much about the recording or the picture at all. We also saw people move away before the photo was taken, because it takes a moment. You have to speak pretty loud or it doesn't pick you up, which shows in the log: a third of the 106 entries had no speech. Some people also got impatient waiting for their entry to sync to the laptop and show up in the journal.
+
+#### Dhanu's reflection
+
+`TO ADD, in Dhanu's own words. Facts from the build that may be worth reflecting on:`
 
 - The size target changed twice. The brooch could not hold a servo, a board and a battery, and the project only worked once it became a clutch.
 - The shell was designed around a mini breadboard. The breadboard we actually had was bigger, so on the last day every joint was soldered instead, testing the motor after each one.
