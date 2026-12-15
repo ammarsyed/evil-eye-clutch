@@ -1,6 +1,6 @@
 # Evil-Eye Clutch: final project write-up
 
-Interactive Device Design, Fall 2026. Team: Dhanushikka Ravichandiran (design, CAD, assembly) and Amar (firmware, electronics).
+Interactive Device Design, Fall 2026. Team: Dhanushikka Ravichandiran (design, CAD, assembly) and Ammar Syed (firmware, electronics).
 
 This page answers each item in the class's `FinalProject.md`, deliverable by deliverable and then rubric row by rubric row. Build instructions are in the [README](README.md).
 
@@ -10,6 +10,7 @@ This page answers each item in the class's `FinalProject.md`, deliverable by del
 > 3. The test plan, and what we saw and heard from people who tried it.
 > 4. Reflections, in our own words.
 > 5. The group work distribution questionnaire (a class form, not part of this repository).
+> 6. The storyboard of the interaction, saved as `media/storyboard.jpg`.
 
 ---
 
@@ -90,7 +91,7 @@ Everything needed to rebuild it is in this repository.
 
 ### 7. Group work distribution questionnaire
 
-`TO ADD: filled in on the class form.` Who did what: Dhanushikka did the concept, CAD, printing and assembly. Amar did the firmware, the electronics and the soldering.
+`TO ADD: filled in on the class form.` Who did what: Dhanushikka did the concept, CAD, printing and assembly. Ammar did the firmware, the electronics and the soldering.
 
 ---
 
@@ -113,6 +114,12 @@ See the timeline under [Concept](#1-concept). The functional check-off loop (voi
 3. You speak. The eye takes one photo of what is in front of it.
 4. You press again. The light goes out and the dome closes.
 5. Later, at your laptop, the entry appears in your journal as text with its photo. The audio is not kept, and nothing leaves the laptop.
+
+**Storyboard.**
+
+![Storyboard of the clutch interaction: closed, press, open and listening, press again, journal entry on the laptop](media/storyboard.jpg)
+
+`TO ADD: media/storyboard.jpg`
 
 ### Exploration of ideas: sketches and notes, no AI (10%)
 
