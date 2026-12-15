@@ -112,7 +112,12 @@ Watching people use it was the best part. People really liked it, and a lot of t
 
 ### 7. Group work distribution questionnaire
 
-`TO ADD: filled in on the class form.` Who did what: Dhanushikka did the concept, CAD, printing and assembly. Ammar did the firmware, the electronics and the soldering.
+Also submitted on the class form. If we had $1000 to split between us:
+
+- **Ammar:** 50/50. We both put in roughly equal effort and worked closely together the whole way, so it's only fair.
+- **Dhanu:** `TO ADD`
+
+Who did what: Dhanushikka did the concept, CAD, printing and assembly. Ammar did the firmware, the electronics and the soldering.
 
 ---
 
